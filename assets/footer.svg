@@ -12,8 +12,8 @@
     .m { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .beat { animation: b 2.2s ease-in-out infinite; transform-origin: 600px 52px; }
     @keyframes b { 0%,100% { transform: scale(1); opacity: .9 } 50% { transform: scale(1.12); opacity: 1 } }
-    .trace { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: t 3.5s linear infinite; }
-    @keyframes t { to { stroke-dashoffset: 0 } }
+    .trace { stroke-dasharray: 1400; animation: t 3.5s linear infinite; }
+    @keyframes t { from { stroke-dashoffset: 1400 } to { stroke-dashoffset: 0 } }
   </style>
   <rect width="1200" height="150" rx="18" fill="#0A0F1F"/>
   <rect width="1200" height="150" rx="18" fill="url(#g)"/>

@@ -38,9 +38,9 @@
   </defs>
 
   <style>
-    .draw { stroke-dasharray: 520; stroke-dashoffset: 520; animation: draw 2.2s cubic-bezier(.65,0,.35,1) forwards; }
+    .draw { stroke-dasharray: 520; animation: draw 2.2s cubic-bezier(.65,0,.35,1) both; }
     .l2 { animation-delay: .15s } .l3 { animation-delay: .3s } .l4 { animation-delay: .45s } .l5 { animation-delay: .6s }
-    @keyframes draw { to { stroke-dashoffset: 0 } }
+    @keyframes draw { from { stroke-dashoffset: 520 } to { stroke-dashoffset: 0 } }
     .word { animation: pulse 4s ease-in-out 2.4s infinite; }
     @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .82 } }
     .grid { animation: run 2.4s linear infinite; }
@@ -49,9 +49,9 @@
     @keyframes scan { 0% { transform: translateY(-40px); opacity: 0 } 10% { opacity: .55 } 50% { opacity: .55 } 60%,100% { transform: translateY(440px); opacity: 0 } }
     .blink { animation: blink 1.4s steps(2, start) infinite; }
     @keyframes blink { to { visibility: hidden } }
-    .fadein { opacity: 0; animation: fade 1s ease 1.8s forwards; }
-    .fadein2 { opacity: 0; animation: fade 1s ease 2.3s forwards; }
-    @keyframes fade { to { opacity: 1 } }
+    .fadein { animation: fade 1s ease 1.8s both; }
+    .fadein2 { animation: fade 1s ease 2.3s both; }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
     .p { animation: float 7s ease-in-out infinite; }
     .p:nth-child(2n) { animation-duration: 9s; animation-delay: -3s }
     .p:nth-child(3n) { animation-duration: 11s; animation-delay: -5s }

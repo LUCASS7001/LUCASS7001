@@ -106,13 +106,13 @@ function render(D) {
   </defs>
   <style>
     .m{font-family:${MONO}} .s{font-family:${SANS}}
-    .up{opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+    .up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
     @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-        .line{stroke-dasharray:2400;stroke-dashoffset:2400;animation:ln 2.4s ease .4s forwards}
-    @keyframes ln{to{stroke-dashoffset:0}}
-    .fill{opacity:0;animation:f 1s ease 1.6s forwards}@keyframes f{to{opacity:1}}
-    .bar{transform:scaleX(0);transform-box:fill-box;transform-origin:left;animation:bar 1.1s cubic-bezier(.65,0,.35,1) forwards}
-    @keyframes bar{to{transform:scaleX(1)}}
+        .line{stroke-dasharray:2400;animation:ln 2.4s ease .4s both}
+    @keyframes ln{from{stroke-dashoffset:2400}to{stroke-dashoffset:0}}
+    .fill{animation:f 1s ease 1.6s both}@keyframes f{from{opacity:0}to{opacity:1}}
+    .bar{transform-box:fill-box;transform-origin:left;animation:bar 1.1s cubic-bezier(.65,0,.35,1) both}
+    @keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
     .pulse{animation:p 1.6s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
   </style>
   <g clip-path="url(#frame)">
@@ -127,7 +127,7 @@ function render(D) {
   add(`<circle cx="204" cy="${56 + 112}" r="96" fill="url(#rg)"/>`);
   const r = 74, len = 2 * Math.PI * r, pct = Math.min(1, cur / Math.max(longest, 1));
   add(`<circle cx="204" cy="168" r="${r}" stroke="${C.panel2}" stroke-width="10"/>`);
-  add(`<circle cx="204" cy="168" r="${r}" stroke="url(#ring)" stroke-width="10" stroke-linecap="round" transform="rotate(-90 204 168)" stroke-dasharray="${len.toFixed(1)}" stroke-dashoffset="${len.toFixed(1)}" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="${len.toFixed(1)}" to="${(len * (1 - Math.max(pct, 0.02))).toFixed(1)}" dur="1.6s" begin="0.3s" fill="freeze" calcMode="spline" keySplines=".65 0 .35 1"/></circle>`);
+  add(`<circle cx="204" cy="168" r="${r}" stroke="url(#ring)" stroke-width="10" stroke-linecap="round" transform="rotate(-90 204 168)" stroke-dasharray="${len.toFixed(1)}" stroke-dashoffset="${(len * (1 - Math.max(pct, 0.02))).toFixed(1)}" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="${len.toFixed(1)}" to="${(len * (1 - Math.max(pct, 0.02))).toFixed(1)}" dur="1.6s" begin="0s" fill="freeze" calcMode="spline" keySplines=".65 0 .35 1"/></circle>`);
   add(`<text x="204" y="178" text-anchor="middle" class="s up" font-size="52" font-weight="800" fill="${C.white}" style="animation-delay:.5s">${cur}</text>`);
   add(`<text x="204" y="202" text-anchor="middle" class="m up" font-size="14" letter-spacing="2" fill="${C.em}" style="animation-delay:.7s">DAY STREAK</text>`);
   add(`<g class="up" style="animation-delay:.9s"><text x="72" y="282" class="m" font-size="13" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">LONGEST</text>
