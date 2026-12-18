@@ -1,43 +1,104 @@
+<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=LUCAS&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=gradient"/> </a> 
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0A0F1F,55:111A2E,100:087F65&section=header&text=LUCAS&fontSize=90&fontColor=00D69A&fontAlignY=36&desc=I%20don%27t%20code%20features%20%E2%80%94%20I%20build%20systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
 </p>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> About Me:</b>
- - ▸ I'm **LUCAS**, a **Discord bot developer** who loves pushing boundaries with advanced, futuristic commands.
- - ▸ Always exploring new ideas, from **AI** and **Music** bots to unique **Server** features.
- - ▸ Tech-driven, detail-focused, and a fan of ***Attack on Titan***.
+<p align="center">
+  <a href="https://github.com/LUCASS7001">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D69A&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%26+System+Architect;Discord+Bots+%E2%80%A2+AI+%E2%80%A2+Music+%E2%80%A2+Server+Systems;Co-Founder+%26+CTO+%40+SawaSpark;Shinzou+wo+Sasageyo." alt="Typing SVG"/>
+  </a>
+</p>
 
+<p align="center">
+  <a href="https://khalildev.cc"><img src="https://img.shields.io/badge/khalildev.cc-111A2E?style=for-the-badge&logo=googlechrome&logoColor=00D69A" alt="Website"/></a>
+  <a href="https://discord.com/users/577600234734092288"><img src="https://img.shields.io/badge/Discord-111A2E?style=for-the-badge&logo=discord&logoColor=00D69A" alt="Discord"/></a>
+  <a href="https://instagram.com/k_77.0"><img src="https://img.shields.io/badge/Instagram-111A2E?style=for-the-badge&logo=instagram&logoColor=00D69A" alt="Instagram"/></a>
+  <a href="https://tiktok.com/@the_lucass7"><img src="https://img.shields.io/badge/TikTok-111A2E?style=for-the-badge&logo=tiktok&logoColor=00D69A" alt="TikTok"/></a>
+  <img src="https://komarev.com/ghpvc/?username=LUCASS7001&label=PROFILE%20VIEWS&color=087F65&style=for-the-badge" alt="Profile views"/>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)]([https://discord.gg/j5u8Qqpa](https://discord.com/users/577600234734092288)) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@K_77.0) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@the_lucass7) 
-[![](https://visitcount.itsvg.in/api?id=LUCASS7001&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0A0F1F,50:00D69A,100:0A0F1F" width="100%"/>
 
-## 💻 Tech Stack:
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat&logo=kotlin&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=flat&logo=assemblyscript&logoColor=white) ![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=flat&logo=Apache+Groovy&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=flat&logo=lua&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=flat&logo=haskell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=flat&logo=NixOS&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=flat&logo=ruby&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=flat&logo=swift&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=flat&logo=alibabacloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=flat&logo=nuxt.js&logoColor=#00DC82) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=flat&logo=pnpm&logoColor=f69220) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=flat&logo=remix&logoColor=white) ![Stylus](https://img.shields.io/badge/stylus-%23ff6347.svg?style=flat&logo=stylus&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=flat&logo=Adobe%20Fonts&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=flat&logo=Meta&logoColor=white)
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=LUCASS7001&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=LUCASS7001&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=LUCASS7001&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
+## ⟡ About
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=LUCASS7001&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+```ts
+const lucas = {
+  role:      ["Full Stack Developer", "System Architect", "Discord Bot Engineer"],
+  position:  "Co-Founder & CTO @ SawaSpark",
+  building:  ["AI bots", "Music bots", "Server systems", "Futuristic commands"],
+  mindset:   "I don't code features — I build systems.",
+  approach:  ["tech-driven", "detail-obsessed", "always pushing boundaries"],
+  anime:     "Attack on Titan",
+};
+```
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
+## ⟡ Arsenal
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=LUCASS7001&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<table align="center">
+  <tr>
+    <td align="center" width="140"><sub><b>LANGUAGES</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,cpp,c,cs,kotlin,swift,lua,php&theme=dark&perline=12" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>FRAMEWORKS</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,discordjs,nextjs,nuxtjs,remix,html,stylus&theme=dark&perline=12" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>CLOUD &amp; OPS</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,cloudflare,gcp,nix,git,github,pnpm&theme=dark&perline=12" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>DESIGN</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr&theme=dark&perline=12" /></td>
+  </tr>
+</table>
 
-# 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://ko-fi.com/W7W8L25ZK) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/emoyami) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/lc70)
+<!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
+## ⟡ Telemetry
 
-### Discord realtime stats
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LUCASS7001&show_icons=true&count_private=true&hide_border=true&border_radius=14&bg_color=0A0F1F&title_color=00D69A&icon_color=00D69A&text_color=C5D0D5&ring_color=00D69A" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LUCASS7001&layout=compact&count_private=true&hide_border=true&border_radius=14&bg_color=0A0F1F&title_color=00D69A&text_color=C5D0D5&langs_count=8" />
+</p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=LUCASS7001&hide_border=true&border_radius=14&background=0A0F1F&stroke=111A2E&ring=00D69A&fire=00D69A&currStreakNum=FFFFFF&currStreakLabel=00D69A&sideNums=C5D0D5&sideLabels=A7F3D0&dates=6B7C85" />
+</p>
 
-### Me & Bot
-<img align="left" width="500" style="margin: 0 10px 0 0;" alt=" " src="https://discord.c99.nl/widget/theme-2/577600234734092288.png">
-<img align="left" width="500" style="margin: 0 10px 0 0;" alt="Bot Widget" src="https://discord.c99.nl/widget/theme-3/1109076213596692603.png"> 
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LUCASS7001&bg_color=0A0F1F&color=C5D0D5&line=00D69A&point=A7F3D0&area=true&area_color=087F65&title_color=00D69A&hide_border=true&radius=14" />
+</p>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=LUCASS7001&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
+</p>
+
+<!-- Snake: generated by .github/workflows/snake.yml -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LUCASS7001/LUCASS7001/output/github-snake.svg" alt="contribution snake" />
+</p>
+
+<!-- ═══════════════════════════  LIVE  ═══════════════════════════ -->
+## ⟡ Live on Discord
+
+<table align="center">
+  <tr>
+    <td align="center"><sub><b>ME</b></sub><br/><img width="420" src="https://discord.c99.nl/widget/theme-2/577600234734092288.png" alt="Lucas on Discord"/></td>
+    <td align="center"><sub><b>MY BOT</b></sub><br/><img width="420" src="https://discord.c99.nl/widget/theme-3/1109076213596692603.png" alt="Bot on Discord"/></td>
+  </tr>
+</table>
+
+<!-- ═══════════════════════════  SUPPORT  ═══════════════════════════ -->
+## ⟡ Fuel the Build
+
+<p align="center">
+  <a href="https://ko-fi.com/lc70"><img src="https://img.shields.io/badge/Ko--fi-087F65?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/></a>
+  <a href="https://paypal.me/emoyami"><img src="https://img.shields.io/badge/PayPal-087F65?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"/></a>
+</p>
+
+<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:087F65,45:111A2E,100:0A0F1F&section=footer" width="100%"/>
+</p>
