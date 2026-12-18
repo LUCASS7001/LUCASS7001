@@ -119,7 +119,7 @@ function render(D) {
   <rect width="${W}" height="${H}" fill="${C.bg}"/>`);
 
   const panel = (x, y, w, h) => add(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="url(#pn)" stroke="${C.em}" stroke-opacity=".14"/>`);
-  const label = (x, y, t, anchor = "start") => add(`<text x="${x}" y="${y}" text-anchor="${anchor}" class="m" font-size="11" letter-spacing="2.5" fill="${C.silver}" fill-opacity=".6">${esc(t)}</text>`);
+  const label = (x, y, t, anchor = "start") => add(`<text x="${x}" y="${y}" text-anchor="${anchor}" class="m" font-size="14" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">${esc(t)}</text>`);
 
   // ── Streak panel
   panel(24, 24, 360, 290);
@@ -128,12 +128,12 @@ function render(D) {
   const r = 74, len = 2 * Math.PI * r, pct = Math.min(1, cur / Math.max(longest, 1));
   add(`<circle cx="204" cy="168" r="${r}" stroke="${C.panel2}" stroke-width="10"/>`);
   add(`<circle cx="204" cy="168" r="${r}" stroke="url(#ring)" stroke-width="10" stroke-linecap="round" transform="rotate(-90 204 168)" stroke-dasharray="${len.toFixed(1)}" stroke-dashoffset="${len.toFixed(1)}" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="${len.toFixed(1)}" to="${(len * (1 - Math.max(pct, 0.02))).toFixed(1)}" dur="1.6s" begin="0.3s" fill="freeze" calcMode="spline" keySplines=".65 0 .35 1"/></circle>`);
-  add(`<text x="204" y="178" text-anchor="middle" class="s up" font-size="46" font-weight="800" fill="${C.white}" style="animation-delay:.5s">${cur}</text>`);
-  add(`<text x="204" y="202" text-anchor="middle" class="m up" font-size="11" letter-spacing="2" fill="${C.em}" style="animation-delay:.7s">DAY STREAK</text>`);
-  add(`<g class="up" style="animation-delay:.9s"><text x="72" y="282" class="m" font-size="11" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">LONGEST</text>
-       <text x="72" y="300" class="s" font-size="15" font-weight="700" fill="${C.white}">${longest} days</text>
-       <text x="336" y="282" text-anchor="end" class="m" font-size="11" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">PAST YEAR</text>
-       <text x="336" y="300" text-anchor="end" class="s" font-size="15" font-weight="700" fill="${C.white}">${fmt(D.total)} contribs</text></g>`);
+  add(`<text x="204" y="178" text-anchor="middle" class="s up" font-size="52" font-weight="800" fill="${C.white}" style="animation-delay:.5s">${cur}</text>`);
+  add(`<text x="204" y="202" text-anchor="middle" class="m up" font-size="14" letter-spacing="2" fill="${C.em}" style="animation-delay:.7s">DAY STREAK</text>`);
+  add(`<g class="up" style="animation-delay:.9s"><text x="72" y="282" class="m" font-size="13" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">LONGEST</text>
+       <text x="72" y="302" class="s" font-size="19" font-weight="700" fill="${C.white}">${longest} days</text>
+       <text x="336" y="282" text-anchor="end" class="m" font-size="13" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">PAST YEAR</text>
+       <text x="336" y="302" text-anchor="end" class="s" font-size="19" font-weight="700" fill="${C.white}">${fmt(D.total)} contribs</text></g>`);
 
   // ── Metric tiles (3 x 2)
   const tiles = [
@@ -146,15 +146,15 @@ function render(D) {
     panel(x, y, tw, th);
     add(`<g class="up" style="animation-delay:${0.2 + i * 0.1}s">
       <rect x="${x + 22}" y="${y + 24}" width="18" height="3" rx="1.5" fill="${C.em}"/>
-      <text x="${x + 22}" y="${y + 52}" class="m" font-size="11" letter-spacing="2.5" fill="${C.silver}" fill-opacity=".6">${k}</text>
-      <text x="${x + 22}" y="${y + 104}" class="s" font-size="42" font-weight="800" fill="${C.white}">${fmt(v)}</text></g>`);
+      <text x="${x + 22}" y="${y + 52}" class="m" font-size="14" letter-spacing="2" fill="${C.silver}" fill-opacity=".6">${k}</text>
+      <text x="${x + 22}" y="${y + 108}" class="s" font-size="48" font-weight="800" fill="${C.white}">${fmt(v)}</text></g>`);
   });
 
   // ── Contribution area chart (weekly sums, last 52 weeks)
-  const cx = 24, cy = 330, cw = 760, ch = 206;
+  const cx = 24, cy = 330, cw = 700, ch = 206;
   panel(cx, cy, cw, ch);
   label(cx + 24, cy + 32, "ACTIVITY · 52 WEEKS");
-  add(`<circle cx="${cx + cw - 76}" cy="${cy + 28}" r="4" fill="${C.em}" class="pulse"/><text x="${cx + cw - 24}" y="${cy + 32}" text-anchor="end" class="m" font-size="11" letter-spacing="2.5" fill="${C.em}">LIVE</text>`);
+  add(`<circle cx="${cx + cw - 88}" cy="${cy + 28}" r="4" fill="${C.em}" class="pulse"/><text x="${cx + cw - 24}" y="${cy + 32}" text-anchor="end" class="m" font-size="14" letter-spacing="2" fill="${C.em}">LIVE</text>`);
   const weeks = [];
   for (let i = 0; i < D.days.length; i += 7) weeks.push(D.days.slice(i, i + 7).reduce((a, d) => a + d.contributionCount, 0));
   const wk = weeks.slice(-52);
@@ -171,10 +171,10 @@ function render(D) {
   add(`<path class="line" d="${smooth}" stroke="${C.em}" stroke-width="2.2" filter="url(#glow)"/>`);
   const last = pts[pts.length - 1];
   add(`<circle class="fill" cx="${last[0]}" cy="${last[1]}" r="4.5" fill="${C.mint}" filter="url(#glow)"/>`);
-  add(`<text x="${px + pw}" y="${py - 12}" text-anchor="end" class="m fill" font-size="11" fill="${C.silver}" fill-opacity=".6">peak ${max}/wk</text>`);
+  add(`<text x="${px + pw}" y="${py - 10}" text-anchor="end" class="m fill" font-size="13" fill="${C.silver}" fill-opacity=".6">peak ${max}/wk</text>`);
 
   // ── Languages
-  const lx = 800, ly = 330, lw = 376, lh = 206;
+  const lx = 740, ly = 330, lw = 436, lh = 206;
   panel(lx, ly, lw, lh);
   label(lx + 24, ly + 32, "LANGUAGES");
   const entries = Object.entries(D.langs).sort((a, b) => b[1] - a[1]);
@@ -188,10 +188,10 @@ function render(D) {
   add(`</g>`);
   top.forEach(([n, v], i) => {
     const col = i % 2, row = Math.floor(i / 2);
-    const x = lx + 24 + col * 172, y = ly + 90 + row * 30;
+    const x = lx + 24 + col * 202, y = ly + 90 + row * 30;
     add(`<g class="up" style="animation-delay:${0.6 + i * 0.07}s"><circle cx="${x + 5}" cy="${y - 4}" r="5" fill="${LANG_RAMP[i]}"/>
-      <text x="${x + 18}" y="${y}" class="s" font-size="14" font-weight="600" fill="${C.white}">${esc(n)}</text>
-      <text x="${x + 150}" y="${y}" text-anchor="end" class="m" font-size="12" fill="${C.silver}" fill-opacity=".7">${((100 * v) / sum).toFixed(1)}%</text></g>`);
+      <text x="${x + 18}" y="${y}" class="s" font-size="17" font-weight="600" fill="${C.white}">${esc(n)}</text>
+      <text x="${x + 186}" y="${y}" text-anchor="end" class="m" font-size="15" fill="${C.silver}" fill-opacity=".7">${((100 * v) / sum).toFixed(1)}%</text></g>`);
   });
 
   add(`<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="19.5" stroke="${C.em}" stroke-opacity=".18"/></g></svg>`);

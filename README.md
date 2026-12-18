@@ -17,19 +17,17 @@
 <a href="https://discord.com/users/577600234734092288"><img src="https://img.shields.io/badge/Discord-0A0F1F?style=for-the-badge&logo=discord&logoColor=00D69A" alt="Discord"/></a>
 <a href="https://instagram.com/k_77.0"><img src="https://img.shields.io/badge/Instagram-0A0F1F?style=for-the-badge&logo=instagram&logoColor=00D69A" alt="Instagram"/></a>
 <a href="https://tiktok.com/@the_lucass7"><img src="https://img.shields.io/badge/TikTok-0A0F1F?style=for-the-badge&logo=tiktok&logoColor=00D69A" alt="TikTok"/></a>
-<img src="https://komarev.com/ghpvc/?username=LUCASS7001&label=VISITORS&color=087F65&style=for-the-badge&abbreviated=true" alt="Visitors"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-about.svg" width="100%" alt="01 // About"/>
 
 <img src="./assets/about.svg" width="100%" alt="whoami — Lucas, Full Stack Developer & System Architect"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-arsenal.svg" width="100%" alt="02 // Arsenal"/>
 
-<br/>
 
 <sub><b><code>LANGUAGES</code></b></sub><br/><br/>
 <img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,cpp,c,cs,kotlin,swift,lua,php&theme=dark&perline=12" alt="Languages"/>
@@ -47,7 +45,7 @@
 <sub><b><code>DESIGN · MOTION</code></b></sub><br/><br/>
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr&theme=dark" alt="Design"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-telemetry.svg" width="100%" alt="03 // Telemetry"/>
 
@@ -55,7 +53,7 @@
 
 <img src="https://raw.githubusercontent.com/LUCASS7001/LUCASS7001/output/github-snake.svg" width="100%" alt="Contribution snake"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-live.svg" width="100%" alt="04 // Live"/>
 
@@ -64,7 +62,7 @@
 <a href="https://discord.com/users/577600234734092288"><img width="49%" src="https://discord.c99.nl/widget/theme-2/577600234734092288.png" alt="Lucas — live Discord status"/></a>
 <img width="49%" src="https://discord.c99.nl/widget/theme-3/1109076213596692603.png" alt="Lucas's bot — live Discord status"/>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-support.svg" width="100%" alt="05 // Support"/>
 
@@ -76,5 +74,7 @@
 <br/><br/>
 
 <img src="./assets/footer.svg" width="100%" alt="Shinzou wo Sasageyo"/>
+
+<img src="https://komarev.com/ghpvc/?username=LUCASS7001&label=visitors&color=087F65&style=flat-square&abbreviated=true" alt="Visitors"/>
 
 </div>

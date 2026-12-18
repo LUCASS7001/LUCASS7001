@@ -16,10 +16,10 @@
 <g transform="translate(22 14)">
 <path d="M6 22 L18 10 L30 22 L18 34Z" stroke="#00D69A" stroke-width="2" filter="url(#g)"/>
 <path class="d" d="M13 22 L18 17 L23 22 L18 27Z" fill="#00D69A"/>
-<text x="46" y="20" class="m" font-size="12" letter-spacing="3" fill="#00D69A">05 //</text>
-<text x="46" y="44" class="t" font-size="26" font-weight="800" letter-spacing="6" fill="#FFFFFF">SUPPORT</text>
+<text x="46" y="20" class="m" font-size="14" letter-spacing="3" fill="#00D69A">05 //</text>
+<text x="46" y="46" class="t" font-size="28" font-weight="800" letter-spacing="6" fill="#FFFFFF">SUPPORT</text>
 </g>
-<text x="1176" y="46" text-anchor="end" class="m" font-size="13" fill="#C5D0D5" fill-opacity=".55">fuel the build //</text>
+<text x="1176" y="46" text-anchor="end" class="m" font-size="17" fill="#C5D0D5" fill-opacity=".6">fuel the build //</text>
 <rect x="14" y="74" width="1172" height="1.5" fill="url(#ln)"/>
 <rect class="sweep" x="14" y="73" width="140" height="3.5" fill="url(#sh)" filter="url(#g)"/>
 </svg>

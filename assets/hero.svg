@@ -93,10 +93,10 @@
 
     <!-- tagline -->
     <g class="fadein">
-      <text x="600" y="248" text-anchor="middle" class="mono" font-size="17" letter-spacing="5" fill="#C5D0D5">FULL STACK DEVELOPER  ·  SYSTEM ARCHITECT  ·  CTO @ SAWASPARK</text>
+      <text x="600" y="248" text-anchor="middle" class="mono" font-size="20" letter-spacing="4" fill="#C5D0D5">FULL STACK DEVELOPER  ·  SYSTEM ARCHITECT  ·  CTO @ SAWASPARK</text>
     </g>
     <g class="fadein2">
-      <text x="600" y="300" text-anchor="middle" class="mono" font-size="15" fill="#00D69A" letter-spacing="1">&gt; I don't code features — I build systems<tspan class="blink">_</tspan></text>
+      <text x="600" y="300" text-anchor="middle" class="mono" font-size="20" fill="#00D69A" letter-spacing="1">&gt; I don't code features — I build systems<tspan class="blink">_</tspan></text>
     </g>
 
     <!-- HUD corners -->
@@ -104,15 +104,15 @@
       <path d="M28 64V28H64"/><path d="M1136 28H1172V64"/>
       <path d="M28 336V372H64"/><path d="M1172 336V372H1136"/>
     </g>
-    <g class="mono" font-size="11" letter-spacing="2" fill="#C5D0D5" fill-opacity="0.55">
+    <g class="mono" font-size="14" letter-spacing="2" fill="#C5D0D5" fill-opacity="0.6">
       <text x="80" y="42">SYS://LUCASS7001</text>
       <text x="1120" y="42" text-anchor="end">BUILD 2026.12</text>
       <text x="80" y="366">DISCORD · AI · MUSIC · SERVERS</text>
     </g>
-    <g class="mono" font-size="11" letter-spacing="2">
-      <circle cx="1056" cy="362" r="4" fill="#00D69A" class="blink"/>
+    <g class="mono" font-size="14" letter-spacing="2">
+      <circle cx="1036" cy="361" r="4" fill="#00D69A" class="blink"/>
       <text x="1120" y="366" text-anchor="end" fill="#00D69A">ONLINE</text>
-      <text x="1044" y="366" text-anchor="end" fill="#C5D0D5" fill-opacity="0.55">STATUS</text>
+      <text x="1022" y="366" text-anchor="end" fill="#C5D0D5" fill-opacity="0.55">STATUS</text>
     </g>
 
     <!-- scanline -->
