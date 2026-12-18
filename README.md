@@ -1,104 +1,80 @@
-<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0A0F1F,55:111A2E,100:087F65&section=header&text=LUCAS&fontSize=90&fontColor=00D69A&fontAlignY=36&desc=I%20don%27t%20code%20features%20%E2%80%94%20I%20build%20systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
-</p>
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  LUCAS — profile system                                       ║
+  ║  Static art:   ./assets/*.svg  (hand-built, animated)         ║
+  ║  Live data:    output branch, rebuilt every 6h by             ║
+  ║                .github/workflows/profile.yml                  ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
 
-<p align="center">
-  <a href="https://github.com/LUCASS7001">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D69A&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%26+System+Architect;Discord+Bots+%E2%80%A2+AI+%E2%80%A2+Music+%E2%80%A2+Server+Systems;Co-Founder+%26+CTO+%40+SawaSpark;Shinzou+wo+Sasageyo." alt="Typing SVG"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://khalildev.cc"><img src="https://img.shields.io/badge/khalildev.cc-111A2E?style=for-the-badge&logo=googlechrome&logoColor=00D69A" alt="Website"/></a>
-  <a href="https://discord.com/users/577600234734092288"><img src="https://img.shields.io/badge/Discord-111A2E?style=for-the-badge&logo=discord&logoColor=00D69A" alt="Discord"/></a>
-  <a href="https://instagram.com/k_77.0"><img src="https://img.shields.io/badge/Instagram-111A2E?style=for-the-badge&logo=instagram&logoColor=00D69A" alt="Instagram"/></a>
-  <a href="https://tiktok.com/@the_lucass7"><img src="https://img.shields.io/badge/TikTok-111A2E?style=for-the-badge&logo=tiktok&logoColor=00D69A" alt="TikTok"/></a>
-  <img src="https://komarev.com/ghpvc/?username=LUCASS7001&label=PROFILE%20VIEWS&color=087F65&style=for-the-badge" alt="Profile views"/>
-</p>
+<img src="./assets/hero.svg" width="100%" alt="LUCAS — Full Stack Developer · System Architect · CTO @ SawaSpark"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0A0F1F,50:00D69A,100:0A0F1F" width="100%"/>
+<br/>
 
-<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
-## ⟡ About
+<a href="https://khalildev.cc"><img src="https://img.shields.io/badge/khalildev.cc-0A0F1F?style=for-the-badge&logo=googlechrome&logoColor=00D69A&labelColor=0A0F1F" alt="Website"/></a>
+<a href="https://discord.com/users/577600234734092288"><img src="https://img.shields.io/badge/Discord-0A0F1F?style=for-the-badge&logo=discord&logoColor=00D69A" alt="Discord"/></a>
+<a href="https://instagram.com/k_77.0"><img src="https://img.shields.io/badge/Instagram-0A0F1F?style=for-the-badge&logo=instagram&logoColor=00D69A" alt="Instagram"/></a>
+<a href="https://tiktok.com/@the_lucass7"><img src="https://img.shields.io/badge/TikTok-0A0F1F?style=for-the-badge&logo=tiktok&logoColor=00D69A" alt="TikTok"/></a>
+<img src="https://komarev.com/ghpvc/?username=LUCASS7001&label=VISITORS&color=087F65&style=for-the-badge&abbreviated=true" alt="Visitors"/>
 
-```ts
-const lucas = {
-  role:      ["Full Stack Developer", "System Architect", "Discord Bot Engineer"],
-  position:  "Co-Founder & CTO @ SawaSpark",
-  building:  ["AI bots", "Music bots", "Server systems", "Futuristic commands"],
-  mindset:   "I don't code features — I build systems.",
-  approach:  ["tech-driven", "detail-obsessed", "always pushing boundaries"],
-  anime:     "Attack on Titan",
-};
-```
+<br/><br/>
 
-<!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
-## ⟡ Arsenal
+<img src="./assets/h-about.svg" width="100%" alt="01 // About"/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="140"><sub><b>LANGUAGES</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,cpp,c,cs,kotlin,swift,lua,php&theme=dark&perline=12" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>FRAMEWORKS</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,discordjs,nextjs,nuxtjs,remix,html,stylus&theme=dark&perline=12" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>CLOUD &amp; OPS</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,cloudflare,gcp,nix,git,github,pnpm&theme=dark&perline=12" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>DESIGN</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr&theme=dark&perline=12" /></td>
-  </tr>
-</table>
+<img src="./assets/about.svg" width="100%" alt="whoami — Lucas, Full Stack Developer & System Architect"/>
 
-<!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
-## ⟡ Telemetry
+<br/><br/>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LUCASS7001&show_icons=true&count_private=true&hide_border=true&border_radius=14&bg_color=0A0F1F&title_color=00D69A&icon_color=00D69A&text_color=C5D0D5&ring_color=00D69A" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LUCASS7001&layout=compact&count_private=true&hide_border=true&border_radius=14&bg_color=0A0F1F&title_color=00D69A&text_color=C5D0D5&langs_count=8" />
-</p>
+<img src="./assets/h-arsenal.svg" width="100%" alt="02 // Arsenal"/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=LUCASS7001&hide_border=true&border_radius=14&background=0A0F1F&stroke=111A2E&ring=00D69A&fire=00D69A&currStreakNum=FFFFFF&currStreakLabel=00D69A&sideNums=C5D0D5&sideLabels=A7F3D0&dates=6B7C85" />
-</p>
+<br/>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LUCASS7001&bg_color=0A0F1F&color=C5D0D5&line=00D69A&point=A7F3D0&area=true&area_color=087F65&title_color=00D69A&hide_border=true&radius=14" />
-</p>
+<sub><b><code>LANGUAGES</code></b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,cpp,c,cs,kotlin,swift,lua,php&theme=dark&perline=12" alt="Languages"/>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LUCASS7001&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
-</p>
+<br/><br/>
 
-<!-- Snake: generated by .github/workflows/snake.yml -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LUCASS7001/LUCASS7001/output/github-snake.svg" alt="contribution snake" />
-</p>
+<sub><b><code>FRAMEWORKS · RUNTIME</code></b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,discordjs,nextjs,nuxtjs,remix,html,stylus&theme=dark" alt="Frameworks"/>
+&nbsp;&nbsp;&nbsp;
+<sub><b><code>CLOUD · OPS</code></b></sub>&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=docker,cloudflare,gcp,nix,git,github&theme=dark" alt="Cloud and ops"/>
 
-<!-- ═══════════════════════════  LIVE  ═══════════════════════════ -->
-## ⟡ Live on Discord
+<br/><br/>
 
-<table align="center">
-  <tr>
-    <td align="center"><sub><b>ME</b></sub><br/><img width="420" src="https://discord.c99.nl/widget/theme-2/577600234734092288.png" alt="Lucas on Discord"/></td>
-    <td align="center"><sub><b>MY BOT</b></sub><br/><img width="420" src="https://discord.c99.nl/widget/theme-3/1109076213596692603.png" alt="Bot on Discord"/></td>
-  </tr>
-</table>
+<sub><b><code>DESIGN · MOTION</code></b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr&theme=dark" alt="Design"/>
 
-<!-- ═══════════════════════════  SUPPORT  ═══════════════════════════ -->
-## ⟡ Fuel the Build
+<br/><br/>
 
-<p align="center">
-  <a href="https://ko-fi.com/lc70"><img src="https://img.shields.io/badge/Ko--fi-087F65?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/></a>
-  <a href="https://paypal.me/emoyami"><img src="https://img.shields.io/badge/PayPal-087F65?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"/></a>
-</p>
+<img src="./assets/h-telemetry.svg" width="100%" alt="03 // Telemetry"/>
 
-<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:087F65,45:111A2E,100:0A0F1F&section=footer" width="100%"/>
-</p>
+<img src="https://raw.githubusercontent.com/LUCASS7001/LUCASS7001/output/telemetry.svg" width="100%" alt="GitHub telemetry — streak, commits, stars, activity and languages"/>
+
+<img src="https://raw.githubusercontent.com/LUCASS7001/LUCASS7001/output/github-snake.svg" width="100%" alt="Contribution snake"/>
+
+<br/><br/>
+
+<img src="./assets/h-live.svg" width="100%" alt="04 // Live"/>
+
+<br/>
+
+<a href="https://discord.com/users/577600234734092288"><img width="49%" src="https://discord.c99.nl/widget/theme-2/577600234734092288.png" alt="Lucas — live Discord status"/></a>
+<img width="49%" src="https://discord.c99.nl/widget/theme-3/1109076213596692603.png" alt="Lucas's bot — live Discord status"/>
+
+<br/><br/>
+
+<img src="./assets/h-support.svg" width="100%" alt="05 // Support"/>
+
+<br/>
+
+<a href="https://ko-fi.com/lc70"><img src="https://img.shields.io/badge/Support_on_Ko--fi-087F65?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/></a>
+<a href="https://paypal.me/emoyami"><img src="https://img.shields.io/badge/PayPal-087F65?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"/></a>
+
+<br/><br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Shinzou wo Sasageyo"/>
+
+</div>
