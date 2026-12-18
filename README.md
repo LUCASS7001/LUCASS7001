@@ -29,21 +29,14 @@
 <img src="./assets/h-arsenal.svg" width="100%" alt="02 // Arsenal"/>
 
 
-<sub><b><code>LANGUAGES</code></b></sub><br/><br/>
+<sub><code>LANGUAGES</code></sub><br/>
 <img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,cpp,c,cs,kotlin,swift,lua,php&theme=dark&perline=12" alt="Languages"/>
-
 <br/><br/>
-
-<sub><b><code>FRAMEWORKS · RUNTIME</code></b></sub><br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,discordjs,nextjs,nuxtjs,remix,html,stylus&theme=dark" alt="Frameworks"/>
-&nbsp;&nbsp;&nbsp;
-<sub><b><code>CLOUD · OPS</code></b></sub>&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=docker,cloudflare,gcp,nix,git,github&theme=dark" alt="Cloud and ops"/>
-
+<sub><code>FRAMEWORKS · CLOUD · OPS</code></sub><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,discordjs,nextjs,nuxtjs,remix,html,docker,cloudflare,gcp,nix,git,github&theme=dark&perline=12" alt="Frameworks, cloud and ops"/>
 <br/><br/>
-
-<sub><b><code>DESIGN · MOTION</code></b></sub><br/><br/>
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr&theme=dark" alt="Design"/>
+<sub><code>DESIGN · MOTION</code></sub><br/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,lr&theme=dark&perline=12" alt="Design and motion"/>
 
 <br/>
 
